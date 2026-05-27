@@ -5,9 +5,9 @@ permalink: /privacy-policy/
 
 # Politica de privacidad de Migalla
 
-Fecha de entrada en vigor: 19 de mayo de 2026.
+Fecha de entrada en vigor: 27 de mayo de 2026.
 
-Migalla es una app iOS de pago para padres, madres o tutores que quieren acompañar habitos tranquilos en la mesa mediante estrellas, avances y recompensas.
+Migalla es una app iOS gratuita con compra opcional dentro de la app, para padres, madres o tutores que quieren acompañar habitos tranquilos en la mesa mediante estrellas, avances y recompensas.
 
 ## Datos que trata la app
 

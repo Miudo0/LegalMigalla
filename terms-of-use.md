@@ -5,7 +5,7 @@ permalink: /terms-of-use/
 
 # Terminos de uso de Migalla
 
-Fecha de entrada en vigor: 19 de mayo de 2026.
+Fecha de entrada en vigor: 27 de mayo de 2026.
 
 Al usar Migalla aceptas estos terminos. Si no estas de acuerdo, no uses la app.
 
@@ -15,9 +15,19 @@ Migalla es una herramienta de apoyo para familias. La app ayuda a registrar sesi
 
 La app no sustituye el criterio de pediatras, nutricionistas, psicologos, terapeutas ocupacionales ni otros profesionales cualificados. Si existen dificultades de alimentacion, salud, conducta o desarrollo, consulta con un profesional.
 
-## App de pago
+## Naturaleza del servicio
 
-Migalla puede venderse como app de pago en App Store. Las compras, precios, impuestos, reembolsos y disponibilidad se gestionan mediante Apple y App Store Connect.
+Las recompensas en Migalla son acuerdos privados dentro de cada familia. La app permite registrar el objetivo, la imagen y las estrellas necesarias, pero el contenido real de la recompensa (una actividad, un plan, un objeto, una salida, etc.) lo decide y lo proporciona exclusivamente la familia que usa la app.
+
+Migalla no incluye, suministra, gestiona, financia ni garantiza ningun premio fisico, regalo, contenido digital descargable, servicio externo, moneda virtual ni recompensa material de ningun tipo. La app actua unicamente como herramienta de seguimiento del progreso. La responsabilidad sobre el cumplimiento de los acuerdos familiares recae enteramente en los adultos responsables del nino.
+
+## Compras dentro de la app
+
+Migalla se descarga gratis desde App Store. Al instalar la app dispondras de un periodo de bienvenida con acceso completo a todas las funciones. Tras ese periodo, las sesiones de mesa tranquila, probar alimentos y crear mas de una recompensa requieren la compra opcional "Migalla Pro".
+
+Migalla Pro es una compra unica (sin suscripciones ni renovaciones), gestionada por Apple a traves de App Store. Es compatible con Compartir en familia, lo que permite que hasta seis miembros de la misma familia compartan la compra.
+
+Los precios, impuestos, reembolsos y disponibilidad por region se gestionan mediante Apple y App Store Connect conforme a sus politicas vigentes.
 
 ## Uso responsable
 
