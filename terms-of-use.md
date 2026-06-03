@@ -5,7 +5,7 @@ permalink: /terms-of-use/
 
 # Terminos de uso de Migalla
 
-Fecha de entrada en vigor: 27 de mayo de 2026.
+Fecha de entrada en vigor: 3 de junio de 2026.
 
 Al usar Migalla aceptas estos terminos. Si no estas de acuerdo, no uses la app.
 
@@ -54,4 +54,4 @@ Estos terminos pueden actualizarse cuando cambie la app, su modelo de negocio o 
 
 ## Contacto
 
-Para soporte, consulta la pagina `/support/`.
+Para soporte, escribe a <miudo09dev@gmail.com> o consulta la pagina `/support/`.

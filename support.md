@@ -5,11 +5,11 @@ permalink: /support/
 
 # Soporte de Migalla
 
-Fecha de entrada en vigor: 19 de mayo de 2026.
+Fecha de entrada en vigor: 3 de junio de 2026.
 
 ## Contacto
 
-Para soporte, privacidad o consultas sobre Migalla, usa el canal de contacto publicado en la ficha de App Store de la app.
+Para soporte, privacidad o consultas sobre Migalla, escribe a <miudo09dev@gmail.com>.
 
 ## Borrado de datos
 
